@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ML Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2 class="logo">ML Dashboard</h2>
+
+        <nav>
+            <a href="index.html" class="active">Dashboard</a>
+            <a href="train.html">Train Model</a>
+            <a href="prediction.html">Prediction</a>
+            <a href="results.html">View Results</a>
+            <a href="models.html">Model Management</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Machine Learning Project
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div>
+                <h1>Dashboard Overview</h1>
+                <p>Machine Learning Performance Analytics</p>
+            </div>
+
+            <div class="profile">Admin</div>
+
+        </header>
+
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Predictions</h3>
+                <p id="dashboardTotalPredictions">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Good Performance</h3>
+                <p id="dashboardGoodResults">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Score</h3>
+                <p id="dashboardAverageScore">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Models</h3>
+                <p id="dashboardTotalModels">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Charts -->
+
+        <section class="dashboard-charts">
+
+            <div class="chart-card">
+
+                <h2>Student Performance Distribution</h2>
+
+                <p>
+                    Number of students in each performance category
+                </p>
+
+                <canvas id="performanceChart"></canvas>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <h2>Prediction Score Analysis</h2>
+
+                <p>
+                    Overview of predicted student scores
+                </p>
+
+                <canvas id="scoreChart"></canvas>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent Predictions -->
+
+        <section class="results-container">
+
+            <div class="results-header">
+
+                <h2>Recent Predictions</h2>
+
+                <a href="results.html">
+                    View All Results
+                </a>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Selected Model</th>
+                            <th>Predicted Score</th>
+                            <th>Performance</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recentPredictions">
+
+                        <tr>
+                            <td colspan="4">
+                                No predictions available yet.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Management | ML Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <h2 class="logo">ML Dashboard</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="train.html">Train Model</a>
+            <a href="prediction.html">Prediction</a>
+            <a href="results.html">View Results</a>
+            <a href="models.html" class="active">Model Management</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Machine Learning Project
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="header">
+            <div>
+                <h1>Model Management</h1>
+                <p>Manage your machine learning models</p>
+            </div>
+
+            <div class="profile">Admin</div>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Models</h3>
+                <p id="totalModels">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Ready Models</h3>
+                <p id="readyModels">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Algorithms</h3>
+                <p id="totalAlgorithms">0</p>
+            </div>
+
+        </section>
+
+        <!-- Models Table -->
+
+        <section class="models-container">
+
+            <div class="models-header">
+             <h2>Registered Models</h2>
+
+            <input
+             type="text"
+            id="modelSearch"
+            class="model-search"
+            placeholder="Search by model name or algorithm..."
+        >
+        </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Model Name</th>
+                            <th>Algorithm</th>
+                            <th>Accuracy</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="modelsTable">
+                        <tr>
+                            <td colspan="5">No models available yet.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Edit Model Form -->
+
+        <section class="edit-model-container" id="editModelContainer">
+
+            <h2>Edit Model</h2>
+
+            <form id="editModelForm">
+
+                <label for="editModelName">Model Name</label>
+                <input
+                    type="text"
+                    id="editModelName"
+                    required
+                >
+
+                <label for="editAlgorithm">Algorithm</label>
+                <select id="editAlgorithm" required>
+                    <option value="Decision Tree">Decision Tree</option>
+                    <option value="Linear Regression">Linear Regression</option>
+                    <option value="Random Forest">Random Forest</option>
+                </select>
+
+                <label for="editPercentage">Training Data (%)</label>
+                <input
+                    type="number"
+                    id="editPercentage"
+                    min="50"
+                    max="90"
+                    required
+                >
+
+                <div class="edit-buttons">
+
+                    <button type="submit" class="save-button">
+                        Save Changes
+                    </button>
+
+                    <button type="button" id="cancelEdit" class="cancel-button">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p id="editStatus"></p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Model | ML Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2 class="logo">ML Dashboard</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="train.html" class="active">Train Model</a>
+            <a href="prediction.html">Prediction</a>
+            <a href="results.html">View Results</a>
+            <a href="models.html">Model Management</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Machine Learning Project
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="header">
+            <div>
+                <h1>Train Model</h1>
+                <p>Configure your machine learning model</p>
+            </div>
+
+            <div class="profile">Admin</div>
+        </header>
+
+        <section class="training-container">
+
+            <div class="training-card">
+
+                <h2>Model Configuration</h2>
+
+                <div id="trainingForm">
+
+                    <label for="modelName">Model Name</label>
+                    <input
+                        type="text"
+                        id="modelName"
+                        placeholder="Enter model name"
+                        required
+                    >
+
+                    <label for="algorithm">Select Algorithm</label>
+                    <select id="algorithm" required>
+                        <option value="">Choose Algorithm</option>
+                        <option value="Decision Tree">Decision Tree</option>
+                        <option value="Linear Regression">Linear Regression</option>
+                        <option value="Random Forest">Random Forest</option>
+                    </select>
+
+                    <label for="percentage">Training Data (%)</label>
+                    <input
+                        type="number"
+                        id="percentage"
+                        min="50"
+                        max="90"
+                        value="80"
+                        required
+                    >
+
+                    <button type="button" id="startTrainingButton">
+                        Start Training
+                    </button>
+
+                </div>
+
+                <div id="trainingStatus" class="training-status">
+                    Model is waiting for training...
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

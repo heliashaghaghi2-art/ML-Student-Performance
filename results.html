@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>View Results | ML Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <h2 class="logo">ML Dashboard</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="train.html">Train Model</a>
+            <a href="prediction.html">Prediction</a>
+            <a href="results.html" class="active">View Results</a>
+            <a href="models.html">Model Management</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Machine Learning Project
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="header">
+
+            <div>
+                <h1>Prediction Results</h1>
+                <p>View and manage prediction records</p>
+            </div>
+
+            <div class="profile">Admin</div>
+
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Predictions</h3>
+                <p id="totalResults">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Good Performance</h3>
+                <p id="goodResults">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Score</h3>
+                <p id="averageScore">0</p>
+            </div>
+
+        </section>
+
+        <section class="results-container">
+
+            <div class="results-header">
+
+                <h2>Results History</h2>
+
+                <button id="clearResults">
+                    Clear All Results
+                </button>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Selected Model</th>
+                            <th>Study Hours</th>
+                            <th>Attendance</th>
+                            <th>Previous Score</th>
+                            <th>Predicted Score</th>
+                            <th>Performance</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="resultsTable">
+
+                        <tr>
+                            <td colspan="7">
+                                No results available yet.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction | ML Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <h2 class="logo">ML Dashboard</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="train.html">Train Model</a>
+            <a href="prediction.html" class="active">Prediction</a>
+            <a href="results.html">View Results</a>
+            <a href="models.html">Model Management</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Machine Learning Project
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="header">
+
+            <div>
+                <h1>Make Prediction</h1>
+                <p>Predict student academic performance</p>
+            </div>
+
+            <div class="profile">Admin</div>
+
+        </header>
+
+        <section class="form-container">
+
+            <h2>Student Information</h2>
+
+            <form id="predictionForm">
+
+                <div class="form-group">
+                    <label for="selectedModel">Select Model</label>
+                    <select id="selectedModel" required>
+                        <option value="">Loading models...</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Enter student name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="studyHours">Study Hours</label>
+                    <input
+                        type="number"
+                        id="studyHours"
+                        min="0"
+                        max="24"
+                        placeholder="Enter study hours"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="attendance">Attendance (%)</label>
+                    <input
+                        type="number"
+                        id="attendance"
+                        min="0"
+                        max="100"
+                        placeholder="Enter attendance"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="previousScore">Previous Score</label>
+                    <input
+                        type="number"
+                        id="previousScore"
+                        min="0"
+                        max="100"
+                        placeholder="Enter previous score"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="predictionButton">
+                    Predict Performance
+                </button>
+
+            </form>
+
+            <div id="predictionResult" class="prediction-result">
+            Your prediction result will appear here.
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

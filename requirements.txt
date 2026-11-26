@@ -1,0 +1,5 @@
+Flask
+pyodbc
+joblib
+pandas
+scikit-learn
